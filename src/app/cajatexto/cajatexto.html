@@ -1,0 +1,8 @@
+<div class="contenedor">
+  <div class="icono-texto">
+    @if (icono === 'usuario') { 👤 }
+    @if (icono === 'password') { ❓ }
+  </div>
+  <div [id]="'caja-' + icono" class="caja-three"></div>
+  <span class="placeholder">{{ placeholder }}</span>
+</div>

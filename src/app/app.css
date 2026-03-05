@@ -1,0 +1,119 @@
+.contenedor-principal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.caja-login {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.titulo {
+  color: white;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+  font-family: Arial, sans-serif;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  letter-spacing: 2px;
+}
+
+.opciones-login {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 15px 0;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.recordar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.recordar input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.olvido {
+  color: #ff6b6b;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.olvido:hover {
+  color: #ff5252;
+  text-decoration: underline;
+}
+
+.contenedor-boton {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.boton-ingresar {
+  padding: 12px 50px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  font-family: Arial, sans-serif;
+  letter-spacing: 1px;
+  width: 100%;
+  max-width: 250px;
+}
+
+.boton-ingresar:hover {
+  background: #2ecc71;
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(46, 204, 113, 0.4);
+}
+
+.boton-ingresar:active {
+  transform: scale(0.95);
+}
+
+.registro {
+  text-align: center;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.enlace-registro {
+  color: #3498db;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.enlace-registro:hover {
+  color: #5dade2;
+  text-decoration: underline;
+}

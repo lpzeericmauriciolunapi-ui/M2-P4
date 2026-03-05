@@ -1,21 +1,36 @@
 <app-fondos></app-fondos>
 
-<div class="contenedorlogin">
-  <div class="cajalogin">
-
+<div class="contenedor-principal">
+  <div class="caja-login">
+    <app-indicador></app-indicador>
+    
+    <h1 class="titulo">Bienvenido</h1>
     
     <app-cajatexto 
-      tipo="text"
       placeholder="Usuario"
       icono="usuario">
     </app-cajatexto>
-
+    
     <app-cajatexto 
-      tipo="password"
       placeholder="Contraseña"
       icono="password">
     </app-cajatexto>
-
-
+    
+    <div class="opciones-login">
+      <label class="recordar">
+        <input type="checkbox"> Recordarme
+      </label>
+      <a href="#" class="olvido">¿Olvidaste tu contraseña?</a>
+    </div>
+    
+    <div class="contenedor-boton">
+      <button class="boton-ingresar">
+        Ingresar
+      </button>
+    </div>
+    
+    <div class="registro">
+      <p>¿No tienes cuenta? <a href="#" class="enlace-registro">Regístrate aquí</a></p>
+    </div>
   </div>
 </div>

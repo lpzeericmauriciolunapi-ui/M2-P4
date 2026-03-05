@@ -6,17 +6,19 @@ import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
 import { FondosComponent } from './fondos/fondos';
 import { CajatextoComponent } from './cajatexto/cajatexto';
+import { IndicadorComponent } from './indicador/indicador';
 
 @NgModule({
   declarations: [
-    App 
+    App
   ],
   imports: [
     BrowserModule,
     AppRoutingModule,
     FormsModule,
-    FondosComponent, 
-    CajatextoComponent
+    FondosComponent,
+    CajatextoComponent,
+    IndicadorComponent
   ],
   providers: [],
   bootstrap: [App]
