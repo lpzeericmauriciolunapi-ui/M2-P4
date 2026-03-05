@@ -1,0 +1,36 @@
+.contenedorcaja {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 25px;
+  padding: 5px 15px;
+  margin: 10px 0;
+  border: 2px solid #ddd;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 300px;
+}
+
+.contenedorcaja:hover {
+  transform: scale(1.05);
+  border-color: #667eea;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.icono {
+  margin-right: 10px;
+  font-size: 1.2rem;
+}
+
+.input {
+  border: none;
+  outline: none;
+  padding: 10px 0;
+  font-size: 1rem;
+  width: 100%;
+  background: transparent;
+}
+
+.input::placeholder {
+  color: #999;
+}

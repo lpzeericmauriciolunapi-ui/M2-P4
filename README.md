@@ -57,3 +57,34 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+```
+P4
+├─ .editorconfig
+├─ angular.json
+├─ package-lock.json
+├─ package.json
+├─ public
+│  └─ favicon.ico
+├─ README.md
+├─ src
+│  ├─ app
+│  │  ├─ app-module.ts
+│  │  ├─ app-routing-module.ts
+│  │  ├─ app.css
+│  │  ├─ app.html
+│  │  ├─ app.spec.ts
+│  │  ├─ app.ts
+│  │  └─ fondos
+│  │     ├─ fondos.css
+│  │     ├─ fondos.html
+│  │     ├─ fondos.spec.ts
+│  │     └─ fondos.ts
+│  ├─ index.html
+│  ├─ main.ts
+│  └─ styles.css
+├─ tsconfig.app.json
+├─ tsconfig.json
+└─ tsconfig.spec.json
+
+```

@@ -1,22 +1,24 @@
-import { NgModule, provideBrowserGlobalErrorListeners } from '@angular/core';
+import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
+import { FormsModule } from '@angular/forms';
 
 import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
-import { Fondos } from './fondos/fondos';
+import { FondosComponent } from './fondos/fondos';
+import { CajatextoComponent } from './cajatexto/cajatexto';
 
 @NgModule({
   declarations: [
-    App,
-    Fondos
+    App 
   ],
   imports: [
     BrowserModule,
-    AppRoutingModule
+    AppRoutingModule,
+    FormsModule,
+    FondosComponent, 
+    CajatextoComponent
   ],
-  providers: [
-    provideBrowserGlobalErrorListeners(),
-  ],
+  providers: [],
   bootstrap: [App]
 })
 export class AppModule { }
